@@ -1,0 +1,153 @@
+{
+  "version": 1,
+  "skills": {
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1773136750732
+    },
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1773136751396
+    },
+    "agent-browser": {
+      "version": "0.2.0",
+      "installedAt": 1773136752075
+    },
+    "find-skills": {
+      "version": "0.1.0",
+      "installedAt": 1773136752743
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1773136753515
+    },
+    "obsidian": {
+      "version": "1.0.0",
+      "installedAt": 1773136754232
+    },
+    "weather": {
+      "version": "1.0.0",
+      "installedAt": 1773136755143
+    },
+    "tencentcloud-lighthouse-skill": {
+      "version": "1.0.0",
+      "installedAt": 1772979775049
+    },
+    "tencent-docs": {
+      "version": "1.0.4",
+      "installedAt": 1772979777037
+    },
+    "tencent-cos-skill": {
+      "version": "1.0.6",
+      "installedAt": 1772979779532
+    },
+    "ontology-mapper": {
+      "version": "2.1.0",
+      "installedAt": 1773143188782
+    },
+    "obsidian-ontology-sync": {
+      "version": "1.0.1",
+      "installedAt": 1773143189565
+    },
+    "self-improving-agent-next": {
+      "version": "2.0.1",
+      "installedAt": 1773143325039
+    },
+    "api-gateway": {
+      "version": "1.0.54",
+      "installedAt": 1773143532854
+    },
+    "gog": {
+      "version": "1.0.0",
+      "installedAt": 1773143551696
+    },
+    "desearch-web-search": {
+      "version": "1.0.1",
+      "installedAt": 1773143555431
+    },
+    "ai-web-automation": {
+      "version": "1.0.0",
+      "installedAt": 1773143558828
+    },
+    "stock-analysis": {
+      "version": "6.2.0",
+      "installedAt": 1773143696448
+    },
+    "firecrawl-search": {
+      "version": "1.0.0",
+      "installedAt": 1773143840777
+    },
+    "microsoft-excel": {
+      "version": "1.0.3",
+      "installedAt": 1773143841594
+    },
+    "docstrange": {
+      "version": "1.0.2",
+      "installedAt": 1773143842337
+    },
+    "ai-humanizer": {
+      "version": "2.1.0",
+      "installedAt": 1773144059697
+    },
+    "markdown-converter": {
+      "version": "1.0.0",
+      "installedAt": 1773144060472
+    },
+    "openai-image-gen": {
+      "version": "1.0.1",
+      "installedAt": 1773144061249
+    },
+    "google-slides": {
+      "version": "1.0.3",
+      "installedAt": 1773144062219
+    },
+    "nano-banana-pro": {
+      "version": "1.0.1",
+      "installedAt": 1773144062910
+    },
+    "openclaw-find-skills": {
+      "version": "1.0.0",
+      "installedAt": 1773144239464
+    },
+    "proactive-agent": {
+      "version": "3.1.0",
+      "installedAt": 1773144240122
+    },
+    "larrybrain": {
+      "version": "1.5.3",
+      "installedAt": 1773144241012
+    },
+    "free-ride": {
+      "version": "1.0.4",
+      "installedAt": 1773144241726
+    },
+    "byterover": {
+      "version": "1.2.2",
+      "installedAt": 1773144242375
+    },
+    "blogwatcher": {
+      "version": "1.0.0",
+      "installedAt": 1773144243052
+    },
+    "outlook": {
+      "version": "1.3.0",
+      "installedAt": 1773144243834
+    },
+    "ocr-python": {
+      "version": "1.0.0",
+      "installedAt": 1773146194390
+    },
+    "smart-web-fetch": {
+      "version": "1.0.0",
+      "installedAt": 1773271562353
+    },
+    "ucloud-deepseek-ocr": {
+      "version": "1.0.0",
+      "installedAt": 1773271680716
+    },
+    "super-ocr": {
+      "version": "0.1.0",
+      "installedAt": 1773274424016
+    }
+  }
+}

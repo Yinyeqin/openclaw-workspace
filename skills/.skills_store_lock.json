@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "skills": {
+    "skill-creator": {
+      "name": "Skill Creator",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=skill-creator",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "tavily-search": {
+      "name": "Tavily Web Search",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=tavily-search",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "summarize": {
+      "name": "Summarize",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=summarize",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "agent-browser": {
+      "name": "Agent Browser",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=agent-browser",
+      "source": "skillhub",
+      "version": "0.2.0"
+    },
+    "find-skills": {
+      "name": "Find Skills",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=find-skills",
+      "source": "skillhub",
+      "version": "0.1.0"
+    },
+    "github": {
+      "name": "Github",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=github",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "obsidian": {
+      "name": "Obsidian",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=obsidian",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "weather": {
+      "name": "Weather",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=weather",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "ontology-mapper": {
+      "name": "Ontology Mapper",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=ontology-mapper",
+      "source": "skillhub",
+      "version": "2.1.0"
+    },
+    "obsidian-ontology-sync": {
+      "name": "Obsidian Ontology Sync",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=obsidian-ontology-sync",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "self-improving-agent-next": {
+      "name": "self-improving-agent",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=self-improving-agent-next",
+      "source": "skillhub",
+      "version": "2.0.1"
+    },
+    "api-gateway": {
+      "name": "API Gateway",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=api-gateway",
+      "source": "skillhub",
+      "version": "1.0.54"
+    },
+    "gog": {
+      "name": "Gog",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=gog",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "desearch-web-search": {
+      "name": "Web Search by Desearch",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=desearch-web-search",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "ai-web-automation": {
+      "name": "AI Web Automation",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=ai-web-automation",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "stock-analysis": {
+      "name": "Stock Analysis",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=stock-analysis",
+      "source": "skillhub",
+      "version": "6.2.0"
+    },
+    "firecrawl-search": {
+      "name": "Firecrawl Search",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=firecrawl-search",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "microsoft-excel": {
+      "name": "Microsoft Excel",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=microsoft-excel",
+      "source": "skillhub",
+      "version": "1.0.3"
+    },
+    "docstrange": {
+      "name": "Nanonets OCR",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=docstrange",
+      "source": "skillhub",
+      "version": "1.0.2"
+    },
+    "ai-humanizer": {
+      "name": "Humanizer",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=ai-humanizer",
+      "source": "skillhub",
+      "version": "2.1.0"
+    },
+    "markdown-converter": {
+      "name": "Markdown Converter",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=markdown-converter",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "openai-image-gen": {
+      "name": "Openai Image Gen",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=openai-image-gen",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "google-slides": {
+      "name": "Google Slides",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=google-slides",
+      "source": "skillhub",
+      "version": "1.0.3"
+    },
+    "nano-banana-pro": {
+      "name": "Nano Banana Pro",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=nano-banana-pro",
+      "source": "skillhub",
+      "version": "1.0.1"
+    },
+    "openclaw-find-skills": {
+      "name": "Find Skills",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=openclaw-find-skills",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "proactive-agent": {
+      "name": "Proactive Agent",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=proactive-agent",
+      "source": "skillhub",
+      "version": "3.1.0"
+    },
+    "larrybrain": {
+      "name": "Larrybrain",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=larrybrain",
+      "source": "skillhub",
+      "version": "1.5.3"
+    },
+    "free-ride": {
+      "name": "Free Ride - Unlimited free AI",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=free-ride",
+      "source": "skillhub",
+      "version": "1.0.4"
+    },
+    "byterover": {
+      "name": "ByteRover",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=byterover",
+      "source": "skillhub",
+      "version": "1.2.2"
+    },
+    "blogwatcher": {
+      "name": "Blogwatcher",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=blogwatcher",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "outlook": {
+      "name": "Outlook",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=outlook",
+      "source": "skillhub",
+      "version": "1.3.0"
+    },
+    "ocr-python": {
+      "name": "OCR with python",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=ocr-python",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "smart-web-fetch": {
+      "name": "Smart Web Fetch",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=smart-web-fetch",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "ucloud-deepseek-ocr": {
+      "name": "ucloud-deepseek-ocr",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=ucloud-deepseek-ocr",
+      "source": "skillhub",
+      "version": "1.0.0"
+    },
+    "super-ocr": {
+      "name": "Super Ocr",
+      "zip_url": "http://lightmake.site/api/v1/download?slug=super-ocr",
+      "source": "skillhub",
+      "version": "0.1.0"
+    }
+  }
+}
