@@ -291,27 +291,30 @@ curl -sH "User-Agent: $UA" "https://aihot.virxact.com/api/public/items?mode=sele
 **AI HOT 日报 · 2026-05-07**
 
 ## 模型发布/更新
-1. **<title>** — <source>
-   <summary 简化版 50 字内>
-   <url>
+1. **<title>** — <source>（<发布时间转人话>）
+   <summary 完整摘要>
+   原文链接：<url>
 
 ## 产品发布/更新
-2. ...
+2. **<title>** — <source>（<发布时间转人话>）
+   <summary 完整摘要>
+   原文链接：<url>
 
 ## 行业动态
-3. ...
+3. ...（格式同上）
 
 ## 论文研究
-4. ...
+4. ...（格式同上）
 
 ## 技巧与观点
-5. ...
+5. ...（格式同上）
 
 ## 快讯（如果 flashes 有内容）
 - <flash.title> — <flash.source>（<flash.publishedAt 转人话>）
+  <flash.sourceUrl>
 ```
 
-**编号贯穿全文**（1, 2, 3 ... N），不在每个 ## 内重新计数——这样用户能一眼数到"今天 27 条"。
+**每条必须包含三项：标题 + 完整摘要 + 原文链接，缺一不可。** 摘要不设字数限制，不要截断。
 
 ### 列表式输出（用 items 端点时）
 
@@ -321,19 +324,17 @@ curl -sH "User-Agent: $UA" "https://aihot.virxact.com/api/public/items?mode=sele
 **AI HOT — 最近 30 条精选**
 
 ## 模型发布/更新
-1. **<title>** — <source>
-   2 小时前
-   <summary>
-   <url>
+1. **<title>** — <source>（<发布时间转人话>）
+   <summary 完整摘要>
+   原文链接：<url>
 
 ## 产品发布/更新
-2. **<title>** — <source>
-   ...
-
-3. ...
+2. **<title>** — <source>（<发布时间转人话>）
+   <summary 完整摘要>
+   原文链接：<url>
 
 ## 行业动态
-4. ...
+3. ...（格式同上）
 ```
 
 **只有 1 个 category** 时（用户明确说"AI 论文"/"模型发布"等），用扁平编号列表：
@@ -341,12 +342,14 @@ curl -sH "User-Agent: $UA" "https://aihot.virxact.com/api/public/items?mode=sele
 ```markdown
 **AI HOT — 最近一周 AI 论文**（2026-05-01 ~ 2026-05-08）
 
-1. **<title>** — <source>
-   <summary>
-   <url>
+1. **<title>** — <source>（<发布时间转人话>）
+   <summary 完整摘要>
+   原文链接：<url>
 
-2. ...
+2. ...（格式同上）
 ```
+
+**每条必须包含四项：标题 + 来源 + 完整摘要 + 原文链接，缺一不可。**
 
 ### 副标题／元信息只写人话
 
@@ -412,5 +415,5 @@ curl -sH "User-Agent: $UA" "https://aihot.virxact.com/api/public/items?mode=sele
 - 公司维度 / 关键词查询用 server-side `?q=<词>`,不要走"拉一批 + 客户端 jq grep"(那只能看到前 100 条池子,会漏)
 - **用户问"最近 N 天 X" 时显式带 `since=<N天前>`**(意图明确 + 元信息能写人话时间窗)。不带 since 服务端默认 7d 兜底,所以不会拉到老条目,但用户问"最近 3 天" 时让服务端默认 7d 会多带 4 天的内容
 - **不要在用户输出里暴露端点路径 / raw 参数 / 限流 / 缓存 TTL / cursor / hasNext 等基础设施细节** — 这些是给开发者看的，用户看不懂。详见上方"给用户的输出格式 → 副标题／元信息只写人话"
-- **不要在压缩 / 跨日 / 跨版块合并输出时丢掉每条的 sourceUrl** — 即使你为篇幅把 3 个日报合并成 5 类总结，每条 item 也必须保留 url（标题后或单独一行）。用户看到一条没 URL 就追溯不到原文，这条信息等于不可信
+- **每条新闻必须包含完整摘要和原文链接，禁止只给标题** — 用户看到一条没有摘要和链接的信息，等于无法核实、无法追溯。哪怕只有 1 条新闻，也不能省略这两项。摘要不设上限，不要截断
 - **不要把"端点路径 / 调用细节"作为输出的引用源** — 引用源就写 `<source>`（OpenAI 官网 / Anthropic Newsroom / X：Berry Xia 这种），不是 `GET /api/public/items?...`
